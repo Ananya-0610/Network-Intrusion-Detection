@@ -1,426 +1,426 @@
-# \# Network Intrusion Detection System
+\# Network Intrusion Detection System
 
-# 
 
-# A Hybrid Machine Learning-Based Network Intrusion Detection System designed to identify malicious network traffic and detect potential cyber threats using machine learning techniques.
 
-# 
+A Hybrid Machine Learning-Based Network Intrusion Detection System designed to identify malicious network traffic and detect potential cyber threats using machine learning techniques.
 
-# \## Overview
 
-# 
 
-# Network security is an important aspect of modern digital infrastructure. Traditional security mechanisms may struggle to identify complex and evolving cyber threats.
+\## Overview
 
-# 
 
-# This project implements a hybrid machine learning approach combining \*\*Random Forest Classification\*\* and \*\*Isolation Forest Anomaly Detection\*\* to analyse network traffic and identify potential intrusions.
 
-# 
+Network security is an important aspect of modern digital infrastructure. Traditional security mechanisms may struggle to identify complex and evolving cyber threats.
 
-# The system includes a React-based frontend and a FastAPI backend to provide an interface for analysing network traffic and viewing prediction results.
 
-# 
 
-# \## Objectives
+This project implements a hybrid machine learning approach combining \*\*Random Forest Classification\*\* and \*\*Isolation Forest Anomaly Detection\*\* to analyse network traffic and identify potential intrusions.
 
-# 
 
-# \- Detect malicious network traffic and distinguish it from normal traffic.
 
-# \- Apply machine learning techniques for network intrusion detection.
+The system includes a React-based frontend and a FastAPI backend to provide an interface for analysing network traffic and viewing prediction results.
 
-# \- Combine supervised classification and unsupervised anomaly detection.
 
-# \- Provide an interface to upload and analyse network traffic data.
 
-# \- Display prediction results through an interactive dashboard.
+\## Objectives
 
-# 
 
-# \## Technologies Used
 
-# 
+\- Detect malicious network traffic and distinguish it from normal traffic.
 
-# | Component | Technologies |
+\- Apply machine learning techniques for network intrusion detection.
 
-# |---|---|
+\- Combine supervised classification and unsupervised anomaly detection.
 
-# | Programming Language | Python, JavaScript |
+\- Provide an interface to upload and analyse network traffic data.
 
-# | Machine Learning | Scikit-learn |
+\- Display prediction results through an interactive dashboard.
 
-# | Classification | Random Forest |
 
-# | Anomaly Detection | Isolation Forest |
 
-# | Data Processing | Pandas, NumPy |
+\## Technologies Used
 
-# | Backend | FastAPI |
 
-# | Frontend | React.js, Vite, CSS |
 
-# | Dataset | UNSW-NB15 |
+| Component | Technologies |
 
-# | API Server | Uvicorn |
+|---|---|
 
-# 
+| Programming Language | Python, JavaScript |
 
-# \## Machine Learning Approach
+| Machine Learning | Scikit-learn |
 
-# 
+| Classification | Random Forest |
 
-# The project uses a hybrid approach:
+| Anomaly Detection | Isolation Forest |
 
-# 
+| Data Processing | Pandas, NumPy |
 
-# \*\*1. Random Forest Classifier\*\*
+| Backend | FastAPI |
 
-# 
+| Frontend | React.js, Vite, CSS |
 
-# A supervised machine learning algorithm used to classify network traffic into normal and malicious categories.
+| Dataset | UNSW-NB15 |
 
-# 
+| API Server | Uvicorn |
 
-# \*\*2. Isolation Forest\*\*
 
-# 
 
-# An unsupervised anomaly detection algorithm used to identify unusual patterns in network traffic.
+\## Machine Learning Approach
 
-# 
 
-# \*\*3. Hybrid Detection\*\*
 
-# 
+The project uses a hybrid approach:
 
-# The two techniques are integrated into the detection pipeline to combine classification with anomaly-based analysis.
 
-# 
 
-# \## Dataset
+\*\*1. Random Forest Classifier\*\*
 
-# 
 
-# The project uses the \*\*UNSW-NB15 Network Intrusion Detection Dataset\*\*, which contains normal network traffic and different categories of cyber attacks.
 
-# 
+A supervised machine learning algorithm used to classify network traffic into normal and malicious categories.
 
-# The dataset is used for preprocessing, model development, testing and evaluation.
 
-# 
 
-# Dataset reference: https://research.unsw.edu.au/projects/unsw-nb15-dataset
+\*\*2. Isolation Forest\*\*
 
-# 
 
-# \## Project Structure
 
-# 
+An unsupervised anomaly detection algorithm used to identify unusual patterns in network traffic.
 
-# ```text
 
-# Network-Intrusion-Detection/
 
-# │
+\*\*3. Hybrid Detection\*\*
 
-# ├── backend/
 
-# │   ├── main.py
 
-# │   ├── make\_samples.py
+The two techniques are integrated into the detection pipeline to combine classification with anomaly-based analysis.
 
-# │   ├── requirements.txt
 
-# │   ├── attack\_sample.json
 
-# │   └── normal\_sample.json
+\## Dataset
 
-# │
 
-# ├── src/
 
-# │   ├── App.jsx
+The project uses the \*\*UNSW-NB15 Network Intrusion Detection Dataset\*\*, which contains normal network traffic and different categories of cyber attacks.
 
-# │   ├── App.css
 
-# │   ├── index.css
 
-# │   ├── main.jsx
+The dataset is used for preprocessing, model development, testing and evaluation.
 
-# │   └── samples.json
 
-# │
 
-# ├── public/
+Dataset reference: https://research.unsw.edu.au/projects/unsw-nb15-dataset
 
-# ├── index.html
 
-# ├── package.json
 
-# ├── package-lock.json
+\## Project Structure
 
-# ├── vite.config.js
 
-# ├── README.md
 
-# └── .gitignore
+```text
 
-# ```
+Network-Intrusion-Detection/
 
-# 
+│
 
-# \## Features
+├── backend/
 
-# 
+│   ├── main.py
 
-# \- Network traffic analysis using machine learning.
+│   ├── make\_samples.py
 
-# \- Hybrid Random Forest and Isolation Forest detection pipeline.
+│   ├── requirements.txt
 
-# \- FastAPI-based backend services.
+│   ├── attack\_sample.json
 
-# \- React-based interactive frontend.
+│   └── normal\_sample.json
 
-# \- CSV upload and analysis functionality.
+│
 
-# \- Display of network intrusion prediction results.
+├── src/
 
-# 
+│   ├── App.jsx
 
-# \## Installation and Setup
+│   ├── App.css
 
-# 
+│   ├── index.css
 
-# \### Prerequisites
+│   ├── main.jsx
 
-# 
+│   └── samples.json
 
-# \- Python 3.10 or compatible version
+│
 
-# \- Node.js and npm
+├── public/
 
-# \- Git
+├── index.html
 
-# 
+├── package.json
 
-# \### 1. Clone the Repository
+├── package-lock.json
 
-# 
+├── vite.config.js
 
-# ```bash
+├── README.md
 
-# git clone https://github.com/Ananya-0610/Network-Intrusion-Detection.git
+└── .gitignore
 
-# cd Network-Intrusion-Detection
+```
 
-# ```
 
-# 
 
-# \### 2. Set Up the Backend
+\## Features
 
-# 
 
-# ```bash
 
-# cd backend
+\- Network traffic analysis using machine learning.
 
-# python -m venv venv
+\- Hybrid Random Forest and Isolation Forest detection pipeline.
 
-# ```
+\- FastAPI-based backend services.
 
-# 
+\- React-based interactive frontend.
 
-# Activate the virtual environment on Windows:
+\- CSV upload and analysis functionality.
 
-# 
+\- Display of network intrusion prediction results.
 
-# ```powershell
 
-# .\\venv\\Scripts\\Activate.ps1
 
-# ```
+\## Installation and Setup
 
-# 
 
-# Install the dependencies:
 
-# 
+\### Prerequisites
 
-# ```bash
 
-# pip install -r requirements.txt
 
-# ```
+\- Python 3.10 or compatible version
 
-# 
+\- Node.js and npm
 
-# \### 3. Configure Model Files
+\- Git
 
-# 
 
-# The trained model files are not included in this repository because of their size.
 
-# 
+\### 1. Clone the Repository
 
-# Place the required model files in the `backend/` directory:
 
-# 
 
-# \- `hybrid\_random\_forest.pkl`
+```bash
 
-# \- `isolation\_forest.pkl`
+git clone https://github.com/Ananya-0610/Network-Intrusion-Detection.git
 
-# \- `preprocessor.pkl`
+cd Network-Intrusion-Detection
 
-# 
+```
 
-# Also provide any dataset file required by the backend configuration.
 
-# 
 
-# \### 4. Start the Backend
+\### 2. Set Up the Backend
 
-# 
 
-# From the `backend` directory:
 
-# 
+```bash
 
-# ```bash
+cd backend
 
-# uvicorn main:app --reload --port 8002
+python -m venv venv
 
-# ```
+```
 
-# 
 
-# \### 5. Set Up the Frontend
 
-# 
+Activate the virtual environment on Windows:
 
-# Open another PowerShell terminal and navigate to the project root:
 
-# 
 
-# ```powershell
+```powershell
 
-# cd path\\to\\Network-Intrusion-Detection
+.\\venv\\Scripts\\Activate.ps1
 
-# ```
+```
 
-# 
 
-# Install frontend dependencies:
 
-# 
+Install the dependencies:
 
-# ```bash
 
-# npm install
 
-# ```
+```bash
 
-# 
+pip install -r requirements.txt
 
-# Start the development server:
+```
 
-# 
 
-# ```bash
 
-# npm run dev
+\### 3. Configure Model Files
 
-# ```
 
-# 
 
-# Open the local URL displayed by Vite in your browser.
+The trained model files are not included in this repository because of their size.
 
-# 
 
-# \*\*Note:\*\* Ensure the frontend API URL matches the backend address and port configured in the project.
 
-# 
+Place the required model files in the `backend/` directory:
 
-# \## API Endpoints
 
-# 
 
-# The FastAPI backend provides endpoints for:
+\- `hybrid\_random\_forest.pkl`
 
-# 
+\- `isolation\_forest.pkl`
 
-# \- `/predict` – Network traffic prediction.
+\- `preprocessor.pkl`
 
-# \- `/analyze` – Network traffic analysis.
 
-# \- `/analyze-upload` – Analysis of uploaded CSV network traffic data.
 
-# 
+Also provide any dataset file required by the backend configuration.
 
-# The endpoints accept the input formats defined by the backend implementation.
 
-# 
 
-# \## Model Evaluation
+\### 4. Start the Backend
 
-# 
 
-# The models are evaluated using standard classification metrics:
 
-# 
+From the `backend` directory:
 
-# \- Accuracy
 
-# \- Precision
 
-# \- Recall
+```bash
 
-# \- F1-score
+uvicorn main:app --reload --port 8002
 
-# 
+```
 
-# Evaluation results should be reported with their corresponding test dataset and experimental setup.
 
-# 
 
-# \## Future Scope
+\### 5. Set Up the Frontend
 
-# 
 
-# \- Improve detection of previously unseen attacks.
 
-# \- Explore additional machine learning and deep learning algorithms.
+Open another PowerShell terminal and navigate to the project root:
 
-# \- Improve real-time network traffic monitoring.
 
-# \- Enhance model performance and scalability.
 
-# \- Integrate additional security monitoring features.
+```powershell
 
-# 
+cd path\\to\\Network-Intrusion-Detection
 
-# \## Author
+```
 
-# 
 
-# \*\*Ananya Sharma\*\*
 
-# 
+Install frontend dependencies:
 
-# BCA Student | Machine Learning \& Cybersecurity Enthusiast
 
-# 
 
-# GitHub: https://github.com/Ananya-0610
+```bash
 
-# 
+npm install
 
-# \---
+```
 
-# 
 
-# \*This project was developed as a machine learning-based network intrusion detection system using the UNSW-NB15 dataset.\*
+
+Start the development server:
+
+
+
+```bash
+
+npm run dev
+
+```
+
+
+
+Open the local URL displayed by Vite in your browser.
+
+
+
+\*\*Note:\*\* Ensure the frontend API URL matches the backend address and port configured in the project.
+
+
+
+\## API Endpoints
+
+
+
+The FastAPI backend provides endpoints for:
+
+
+
+\- `/predict` – Network traffic prediction.
+
+\- `/analyze` – Network traffic analysis.
+
+\- `/analyze-upload` – Analysis of uploaded CSV network traffic data.
+
+
+
+The endpoints accept the input formats defined by the backend implementation.
+
+
+
+\## Model Evaluation
+
+
+
+The models are evaluated using standard classification metrics:
+
+
+
+\- Accuracy
+
+\- Precision
+
+\- Recall
+
+\- F1-score
+
+
+
+Evaluation results should be reported with their corresponding test dataset and experimental setup.
+
+
+
+\## Future Scope
+
+
+
+\- Improve detection of previously unseen attacks.
+
+\- Explore additional machine learning and deep learning algorithms.
+
+\- Improve real-time network traffic monitoring.
+
+\- Enhance model performance and scalability.
+
+\- Integrate additional security monitoring features.
+
+
+
+\## Author
+
+
+
+\*\*Ananya Sharma\*\*
+
+
+
+BCA Student | Machine Learning \& Cybersecurity Enthusiast
+
+
+
+GitHub: https://github.com/Ananya-0610
+
+
+
+\---
+
+
+
+\*This project was developed as a machine learning-based network intrusion detection system using the UNSW-NB15 dataset.\*
 
